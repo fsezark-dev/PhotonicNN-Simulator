@@ -1,0 +1,12 @@
+[
+    {
+        "effect_name": "drift",
+        "strength": 0.1,
+        "noisy_layers": [
+            0,
+            1
+        ],
+        "mean_drop": 0.01,
+        "standard_error": 0.002
+    }
+]
