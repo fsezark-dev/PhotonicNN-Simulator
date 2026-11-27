@@ -33,8 +33,8 @@ def main():
 
     num_seeds = 20
 
-    results_dir = Path("./results")
-    figures_dir = Path("./figures")
+    results_dir = Path("results")
+    figures_dir = Path("figures")
 
     results_dir.mkdir(parents=True, exist_ok=True)
     figures_dir.mkdir(parents=True, exist_ok=True)
